@@ -680,13 +680,13 @@ via:{t:'Vías sensitivas y motoras',ico:'🛣️',intro:'Haces que comunican el 
  reto:[['som','Toca el cuerpo celular.'],['den','Toca las prolongaciones receptoras.'],['axo','Toca la que conduce el impulso.'],['sin','Toca el punto de comunicación.']],
  caso:{sexo:'h',voz:['“Mis piernas no','me responden…”'],txt:'Tras una infección, un hombre de 35 años no mueve bien las piernas. Sus nervios periféricos perdieron la mielina.',q:'¿Qué parte de la neurona está afectada?',op:['El axón (su vaina de mielina)','El soma','Las dendritas'],dx:'Pérdida de mielina del axón.',exp:'La mielina aísla el axón y acelera la conducción. Sin ella, la señal llega lenta y el músculo responde mal.',les:['axo'],det:'Un ejemplo es el síndrome de Guillain-Barré; se confirma con estudios de conducción nerviosa.'},
  ev:['Contenido de clase y atlas de neuroanatomía.','','','Completar la referencia del texto guía o atlas en formato Vancouver.','']},
-mta:{t:'Metatálamo',ico:'👁️',intro:'Porción posterior e inferior del diencéfalo formada por los cuerpos geniculados. Retransmite la información visual y auditiva hacia la corteza.',
+mta:{t:'Metatálamo',dos:true,ico:'👁️',intro:'Porción posterior e inferior del diencéfalo formada por los cuerpos geniculados. Retransmite la información visual y auditiva hacia la corteza.',
  nota:'Vista posterolateral esquemática. Los colículos pertenecen al mesencéfalo y se muestran solo como referencia.',
  fondo:`<path d="M60 220C50 100 150 40 235 70C300 95 300 200 240 240C180 260 80 270 60 220Z" fill="#f2b8bd"/><ellipse cx="320" cy="170" rx="22" ry="18" fill="#d9cfc9"/><ellipse cx="320" cy="232" rx="22" ry="18" fill="#d9cfc9"/>`,
- p:[['gel','Cuerpo geniculado lateral','Cara inferior del pulvinar, hacia lateral.','Relevo de la vía visual hacia la corteza occipital.',elip(120,275,24,20,COL[0]),95,350,118,290],
-    ['gem','Cuerpo geniculado medial','Medial al lateral, bajo el pulvinar.','Relevo de la vía auditiva hacia la corteza temporal.',elip(185,278,24,20,COL[2]),250,350,188,292],
-    ['tra','Tracto óptico','Llega al cuerpo geniculado lateral.','Conduce las fibras retinianas hacia el relevo visual.',linea('M20 300Q70 292 98 280',COL[1],14),60,235,50,296],
-    ['bci','Brazo del colículo inferior','Une el colículo inferior con el cuerpo geniculado medial.','Lleva información auditiva hacia el relevo del metatálamo.',linea('M205 270Q262 268 302 238',COL[3],10),335,100,285,255]],
+ p:[['gel','Cuerpo geniculado lateral','Cara inferior del pulvinar, hacia lateral.','Relevo de la vía visual hacia la corteza occipital.',elip(120,275,24,20,COL[0]),165,350,118,290],
+    ['gem','Cuerpo geniculado medial','Medial al lateral, bajo el pulvinar.','Relevo de la vía auditiva hacia la corteza temporal.',elip(185,278,24,20,COL[2]),320,350,188,292],
+    ['tra','Tracto óptico','Llega al cuerpo geniculado lateral.','Conduce las fibras retinianas hacia el relevo visual.',linea('M20 300Q70 292 98 280',COL[1],14),58,385,50,296],
+    ['bci','Brazo del colículo inferior','Une el colículo inferior con el cuerpo geniculado medial.','Lleva información auditiva hacia el relevo del metatálamo.',linea('M205 270Q262 268 302 238',COL[3],10),320,100,285,255]],
  mapa:'Metatálamo',
  cmp:['Geniculado lateral','Geniculado medial','El relevo de la vista','El relevo del oído',[['🎯 Función','Relevo visual','Relevo auditivo'],['📍 Recibe de','Tracto óptico (retina)','Brazo del colículo inferior'],['✨ Envía a','Corteza visual (occipital)','Corteza auditiva (temporal)']]],
  via:['La vía visual',[['👁️','Retina','Capta la luz'],['🧵','Tracto óptico','Fibras tras el quiasma'],['📮','Cuerpo geniculado lateral','Relevo talámico'],['🌈','Radiaciones ópticas','Hacia el lóbulo occipital'],['✨','Corteza visual primaria','Surco calcarino']],'Vía visual simplificada.'],
@@ -708,12 +708,12 @@ mta:{t:'Metatálamo',ico:'👁️',intro:'Porción posterior e inferior del dien
  reto:[['ade','Toca el lóbulo anterior.'],['nhp','Toca el que libera ADH.'],['inf','Toca el tallo.'],['qui','Toca lo que cruza por encima.']],
  caso:{sexo:'h',voz:['“Me duele la cabeza','y veo como túnel…”'],txt:'Un hombre de 45 años tiene dolor de cabeza y pierde la visión de los lados en ambos ojos. Un tumor de la hipófisis crece hacia arriba.',q:'¿Qué estructura comprime?',op:['Quiasma óptico','Tracto óptico izquierdo','Cuerpo geniculado lateral derecho'],dx:'Compresión del quiasma óptico.',exp:'El quiasma queda justo encima de la hipófisis. Allí cruzan las fibras de la mitad nasal de cada retina, que ven los campos de los lados.',les:['ade','qui'],det:'Resonancia magnética y campimetría.'},
  ev:['Contenido de clase y atlas de neuroanatomía.','','','Completar la referencia del texto guía o atlas en formato Vancouver.','']},
- cir:{t:'Órganos circunventriculares',ico:'🚪',intro:'Pequeñas áreas junto a los ventrículos, sin barrera hematoencefálica típica. Permiten al cerebro detectar sustancias de la sangre y liberar hormonas.',
+ cir:{t:'Órganos circunventriculares',dos:true,ico:'🚪',intro:'Pequeñas áreas junto a los ventrículos, sin barrera hematoencefálica típica. Permiten al cerebro detectar sustancias de la sangre y liberar hormonas.',
  nota:'Corte sagital esquemático, no a escala.',
  fondo:`<path d="M60 220C40 90 130 25 215 30C310 32 350 100 335 200C320 225 280 215 260 225L150 228C110 235 70 250 60 220Z" fill="#f2b8bd"/><path d="M175 110Q200 135 195 215L172 215Q165 150 175 110Z" fill="#cfe6f5"/><path d="M180 215L225 215L220 280L240 340L195 345L190 280Z" fill="#f0c9a0"/><path d="M235 270L265 300L235 330Z" fill="#cfe6f5"/>`,
- p:[['sfo','Órgano subfornical','Techo del III ventrículo, cerca del foramen interventricular.','Detecta angiotensina y osmolaridad; participa en la sed.',elip(190,118,14,11,COL[0]),90,70,184,114],
-    ['ovl','Órgano vascular de la lámina terminal','Pared anterior del III ventrículo.','Detecta cambios de osmolaridad y regula sed y temperatura.',elip(160,205,12,14,COL[1]),65,265,155,210],
-    ['pin','Glándula pineal','Techo posterior del III ventrículo (epitálamo).','Secreta melatonina y sincroniza los ritmos circadianos.',elip(244,150,14,12,COL[2]),330,100,250,146],
+ p:[['sfo','Órgano subfornical','Techo del III ventrículo, cerca del foramen interventricular.','Detecta angiotensina y osmolaridad; participa en la sed.',elip(190,118,14,11,COL[0]),62,30,184,114],
+    ['ovl','Órgano vascular de la lámina terminal','Pared anterior del III ventrículo.','Detecta cambios de osmolaridad y regula sed y temperatura.',elip(160,205,12,14,COL[1]),90,330,155,210],
+    ['pin','Glándula pineal','Techo posterior del III ventrículo (epitálamo).','Secreta melatonina y sincroniza los ritmos circadianos.',elip(244,150,14,12,COL[2]),332,262,250,146],
     ['apo','Área postrema','Suelo del IV ventrículo, en el bulbo.','Centro del vómito: detecta toxinas y fármacos en la sangre.',elip(238,302,12,14,COL[3]),330,340,245,306]],
  mapa:'Circunventriculares',
  cmp:['Órgano circunventricular','Resto del encéfalo','Sin barrera típica','Con barrera protectora',[['🩸 Capilares','Fenestrados','Con uniones estrechas'],['🎯 Función','Sensar la sangre y secretar hormonas','Proteger el tejido nervioso'],['🚨 Riesgo','Entran toxinas y fármacos','Pocas sustancias lo cruzan']]],
@@ -744,7 +744,9 @@ function dib(id,fn,les){
   <g filter="url(#mano)" stroke="#3b2c28" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">${z.fondo}</g>
   ${z.p.map(p=>{const mal=les&&les.includes(p[0]);const forma=p[4].replace(/stroke:#\w+;/g,m=>mal?'stroke:#e01b24;':m).replace(/fill="#\w+"/g,m=>mal&&!m.includes('none')?'fill="#e01b24"':m);
    return fn?`<g class="zona" id="z-${p[0]}" tabindex="0" role="button" aria-label="${fn==='zex'?p[1]:'Estructura'}" onclick="${fn}('${p[0]}')" onkeydown="if(event.key=='Enter'||event.key==' '){event.preventDefault();${fn}('${p[0]}')}" filter="url(#mano)">${forma}</g>`:`<g filter="url(#mano)">${forma}</g>`}).join('')}
-  ${fn==='zex'?z.p.map((p,i)=>`<g style="pointer-events:none"><path d="M${p[5]} ${p[6]<200?p[6]+6:p[6]-16}L${p[7]} ${p[8]}" stroke="${COL[i]}" stroke-width="2.5" filter="url(#mano)"/><circle cx="${p[7]}" cy="${p[8]}" r="4" fill="#3b2c28"/><text x="${p[5]}" y="${p[6]}" text-anchor="middle" style="${mano}">${p[1]}</text></g>`).join(''):''}
+  ${fn==='zex'?z.p.map((p,i)=>{let L=[p[1]];if(z.dos&&p[1].length>17){const w=p[1].split(' ');let k=1,b=1e9;for(let j=1;j<w.length;j++){const d=Math.abs(w.slice(0,j).join(' ').length-w.slice(j).join(' ').length);if(d<b){b=d;k=j}}L=[w.slice(0,k).join(' '),w.slice(k).join(' ')]}
+   const arriba=p[6]<200,y0=arriba?p[6]:p[6]-(L.length-1)*16,yl=arriba?p[6]+(L.length-1)*16+6:y0-16,mw=Math.max(...L.map(t=>t.length))*8/2+6,x=z.dos?Math.max(mw,Math.min(400-mw,p[5])):p[5];
+   return `<g style="pointer-events:none"><path d="M${x} ${yl}L${p[7]} ${p[8]}" stroke="${COL[i]}" stroke-width="2.5" filter="url(#mano)"/><circle cx="${p[7]}" cy="${p[8]}" r="4" fill="#3b2c28"/><text text-anchor="middle" style="${mano}">${L.map((t,j)=>`<tspan x="${x}" y="${y0+j*16}">${t}</tspan>`).join('')}</text></g>`}).join(''):''}
   </svg>`;
 }
 const limb=(d,c,w)=>`<path d="${d}" fill="none" stroke="#3b2c28" stroke-width="${w+6}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
